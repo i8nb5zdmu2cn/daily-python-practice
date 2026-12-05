@@ -8,9 +8,11 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 2（2026-12-02）：未提交（推送审批超时，练习未上 GitHub，不补交）
 - Day 3（2026-12-03）：回文判断 — `day-03/palindrome_check.py`
 - Day 4（2026-12-04）：二分查找 — `day-04/binary_search.py`
+- Day 5（2026-12-05）：未提交（插入排序已写好本地跑通，推送未在 JST 午夜前完成，不补交）
+- Day 6（2026-12-06）：栈 — `day-06/stack.py`
 
 ## 运行
 
 ```bash
-python3 day-04/binary_search.py
+python3 day-06/stack.py
 ```
