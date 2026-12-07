@@ -10,9 +10,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 4（2026-12-04）：二分查找 — `day-04/binary_search.py`
 - Day 5（2026-12-05）：未提交（插入排序已写好本地跑通，推送未在 JST 午夜前完成，不补交）
 - Day 6（2026-12-06）：栈 — `day-06/stack.py`
+- Day 7（2026-12-07）：队列 — `day-07/queue.py`
 
 ## 运行
 
 ```bash
-python3 day-06/stack.py
+python3 day-07/queue.py
 ```
