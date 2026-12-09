@@ -12,9 +12,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 6（2026-12-06）：栈 — `day-06/stack.py`
 - Day 7（2026-12-07）：队列 — `day-07/queue.py`
 - Day 8（2026-12-08）：链表 — `day-08/linked_list.py`
+- Day 9（2026-12-09）：哈希表 — `day-09/hash_table.py`
 
 ## 运行
 
 ```bash
-python3 day-08/linked_list.py
+python3 day-09/hash_table.py
 ```
