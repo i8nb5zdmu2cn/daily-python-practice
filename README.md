@@ -14,9 +14,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 8（2026-12-08）：链表 — `day-08/linked_list.py`
 - Day 9（2026-12-09）：哈希表 — `day-09/hash_table.py`
 - Day 10（2026-12-10）：归并排序 — `day-10/merge_sort.py`
+- Day 11（2026-12-11）：快速排序 — `day-11/quick_sort.py`
 
 ## 运行
 
 ```bash
-python3 day-10/merge_sort.py
+python3 day-11/quick_sort.py
 ```
