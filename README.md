@@ -15,9 +15,11 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 9（2026-12-09）：哈希表 — `day-09/hash_table.py`
 - Day 10（2026-12-10）：归并排序 — `day-10/merge_sort.py`
 - Day 11（2026-12-11）：快速排序 — `day-11/quick_sort.py`
+- Day 12（2026-12-12）：未提交（二叉树遍历已写好本地跑通，JST 午夜前未发起推送，不补交）
+- Day 13（2026-12-13）：递归 — `day-13/fibonacci.py`
 
 ## 运行
 
 ```bash
-python3 day-11/quick_sort.py
+python3 day-13/fibonacci.py
 ```
