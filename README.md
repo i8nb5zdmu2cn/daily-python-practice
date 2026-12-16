@@ -19,9 +19,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 13（2026-12-13）：递归 — `day-13/fibonacci.py`
 - Day 14（2026-12-14）：滑动窗口 — `day-14/sliding_window.py`
 - Day 15（2026-12-15）：前缀和 — `day-15/prefix_sum.py`
+- Day 16（2026-12-16）：双指针 — `day-16/two_pointers.py`
 
 ## 运行
 
 ```bash
-python3 day-15/prefix_sum.py
+python3 day-16/two_pointers.py
 ```
