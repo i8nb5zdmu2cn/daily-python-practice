@@ -20,9 +20,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 14（2026-12-14）：滑动窗口 — `day-14/sliding_window.py`
 - Day 15（2026-12-15）：前缀和 — `day-15/prefix_sum.py`
 - Day 16（2026-12-16）：双指针 — `day-16/two_pointers.py`
+- Day 17（2026-12-17）：动态规划入门（爬楼梯） — `day-17/dynamic_programming.py`
 
 ## 运行
 
 ```bash
-python3 day-16/two_pointers.py
+python3 day-17/dynamic_programming.py
 ```
