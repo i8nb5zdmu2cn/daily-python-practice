@@ -21,9 +21,13 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 15（2026-12-15）：前缀和 — `day-15/prefix_sum.py`
 - Day 16（2026-12-16）：双指针 — `day-16/two_pointers.py`
 - Day 17（2026-12-17）：动态规划入门（爬楼梯） — `day-17/dynamic_programming.py`
+- Day 18（2026-12-18）：未提交（广度优先搜索已写好本地跑通，JST 午夜前未发起推送，不补交）
+- Day 19（2026-12-19）：未提交（深度优先搜索已写好本地跑通，JST 午夜前未发起推送，不补交）
+- Day 20（2026-12-20）：未提交（堆与 Top K 已写好本地跑通，JST 午夜前未发起推送，不补交）
+- Day 21（2026-12-21）：并查集 — `day-21/union_find.py`
 
 ## 运行
 
 ```bash
-python3 day-17/dynamic_programming.py
+python3 day-21/union_find.py
 ```
