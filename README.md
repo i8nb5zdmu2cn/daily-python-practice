@@ -25,9 +25,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 19（2026-12-19）：未提交（深度优先搜索已写好本地跑通，JST 午夜前未发起推送，不补交）
 - Day 20（2026-12-20）：未提交（堆与 Top K 已写好本地跑通，JST 午夜前未发起推送，不补交）
 - Day 21（2026-12-21）：并查集 — `day-21/union_find.py`
+- Day 22（2026-12-22）：Dijkstra 最短路径 — `day-22/dijkstra.py`
 
 ## 运行
 
 ```bash
-python3 day-21/union_find.py
+python3 day-22/dijkstra.py
 ```
