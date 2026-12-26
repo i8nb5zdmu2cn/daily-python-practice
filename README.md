@@ -29,9 +29,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 23（2026-12-23）：拓扑排序 — `day-23/topological_sort.py`
 - Day 24（2026-12-24）：Kruskal 最小生成树 — `day-24/kruskal_mst.py`
 - Day 25（2026-12-25）：Bellman-Ford 最短路径 — `day-25/bellman_ford.py`
+- Day 26（2026-12-26）：Floyd-Warshall 全源最短路径 — `day-26/floyd_warshall.py`
 
 ## 运行
 
 ```bash
-python3 day-25/bellman_ford.py
+python3 day-26/floyd_warshall.py
 ```
