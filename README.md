@@ -32,9 +32,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 26（2026-12-26）：Floyd-Warshall 全源最短路径 — `day-26/floyd_warshall.py`
 - Day 27（2026-12-27）：LRU 缓存 — `day-27/lru_cache.py`
 - Day 28（2026-12-28）：Trie 前缀树 — `day-28/trie.py`
+- Day 29（2026-12-29）：0/1 背包 — `day-29/knapsack.py`
 
 ## 运行
 
 ```bash
-python3 day-28/trie.py
+python3 day-29/knapsack.py
 ```
