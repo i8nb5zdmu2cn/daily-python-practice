@@ -33,9 +33,10 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 27（2026-12-27）：LRU 缓存 — `day-27/lru_cache.py`
 - Day 28（2026-12-28）：Trie 前缀树 — `day-28/trie.py`
 - Day 29（2026-12-29）：0/1 背包 — `day-29/knapsack.py`
+- Day 30（2026-12-30）：编辑距离 — `day-30/edit_distance.py`
 
 ## 运行
 
 ```bash
-python3 day-29/knapsack.py
+python3 day-30/edit_distance.py
 ```
