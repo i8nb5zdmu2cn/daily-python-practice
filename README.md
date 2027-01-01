@@ -35,9 +35,11 @@ Mason 的 GitHub 每日 Python 编程练习。
 - Day 29（2026-12-29）：0/1 背包 — `day-29/knapsack.py`
 - Day 30（2026-12-30）：编辑距离 — `day-30/edit_distance.py`
 - Day 31（2026-12-31）：Prim 最小生成树 — `day-31/prim_mst.py`
+- Day 32（2027-01-01）：未提交（最长递增子序列已写好本地跑通，JST 午夜前未发起推送，不补交）
+- Day 33（2027-01-02）：零钱兑换 — `day-33/coin_change.py`
 
 ## 运行
 
 ```bash
-python3 day-31/prim_mst.py
+python3 day-33/coin_change.py
 ```
